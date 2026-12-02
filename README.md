@@ -2,6 +2,18 @@
 
 AREA is an automation platform inspired by IFTTT/Zapier. It includes a Go microservice backend (gateway + services), a Next.js web client, and a Flutter mobile app.
 
+## Preview
+
+![AREA web client: the area board](docs/screenshots/web-dashboard.png)
+
+| Create an area | Connected services |
+| --- | --- |
+| ![Area creation wizard: picking the trigger service](docs/screenshots/web-create.png) | ![Services connected to the account](docs/screenshots/web-services.png) |
+| **All areas** | **Landing page** |
+| ![Grid of areas, each linking a trigger to a reaction](docs/screenshots/web-areas.png) | ![Public landing page](docs/screenshots/web-home.png) |
+
+_Screenshots of the Next.js web client with demo data._
+
 ## Repository Map
 - `Backend/` - Go gateway + microservices
 - `Web/` - Web client (Next.js)
